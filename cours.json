@@ -1,0 +1,1339 @@
+{
+ "titre": "Le travail social en psychiatrie",
+ "sous_titre": "Le métier d’assistant de service social et le secret professionnel.",
+ "public": "Étudiants, professionnels de santé et du social, personnes concernées.",
+ "piece": "entretien",
+ "chapitres": [
+  {
+   "id": "metier",
+   "titre": "L’assistant de service social agit sur la vie sociale",
+   "piece": "entretien",
+   "objectifs": [
+    "Définir le métier et dire qui peut l’exercer.",
+    "Repérer les domaines d’une évaluation sociale.",
+    "Juger la solidité des preuves sur l’aide sociale."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Chacun peut prendre le titre d’assistant de service social.",
+     "reponse": false,
+     "explication": "La loi le réserve aux personnes diplômées ou autorisées.",
+     "sources": [
+      "casf_l411_1"
+     ]
+    },
+    {
+     "affirmation": "Les dettes vont souvent avec des troubles psychiques.",
+     "reponse": true,
+     "explication": "Une méta-analyse retrouve ce lien. Elle ne prouve pas la cause.",
+     "sources": [
+      "richardson2013"
+     ]
+    },
+    {
+     "affirmation": "Dans l’essai français, le logement accompagné a réduit les symptômes.",
+     "reponse": false,
+     "explication": "Le logement est devenu plus stable. Les symptômes n’ont pas différé.",
+     "sources": [
+      "tinland2020"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "M. R. est suivi en psychiatrie.",
+     "Il a reçu des lettres de relance pour son loyer.",
+     "Il dort mal et ne sort presque plus."
+    ],
+    "question": "Par quoi commencer avec M. R. ?",
+    "suite": [
+     "Son frère affirme qu’il gère très bien son argent.",
+     "M. R. dit ne plus ouvrir son courrier."
+    ],
+    "issue": [
+     "Proposer d’ouvrir le courrier ensemble, avec son accord.",
+     "Faire le point sur le loyer, les ressources et les droits.",
+     "Chercher une urgence, comme un risque d’expulsion.",
+     "Informer M. R. avant un échange avec l’équipe."
+    ],
+    "incertain": [
+     "Le montant des dettes reste inconnu.",
+     "Le lien entre les soucis et le sommeil reste à explorer.",
+     "La place du frère dépend du choix de M. R."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "Le titre est réservé aux personnes diplômées",
+     "texte": [
+      "Il faut un diplôme d’État pour porter ce titre.",
+      "Certains diplômes étrangers peuvent être reconnus.",
+      "Ce métier est soumis au secret professionnel."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Les textes qui encadrent le métier",
+      "entetes": [
+       "Texte",
+       "Ce qu’il fixe"
+      ],
+      "lignes": [
+       [
+        "CASF, article L. 411-1",
+        "Le titre réservé"
+       ],
+       [
+        "CASF, article D. 451-29",
+        "Le diplôme d’État"
+       ],
+       [
+        "CASF, article L. 411-3",
+        "Le secret professionnel"
+       ],
+       [
+        "Arrêté du 6 octobre 2025",
+        "Le diplôme d’État"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Le titre, le diplôme et le grade",
+      "texte": [
+       "CASF veut dire code de l’action sociale et des familles.",
+       "Son article L. 411-1 réserve le titre et les emplois correspondants aux diplômés.",
+       "Des ressortissants européens peuvent aussi être autorisés, sous conditions, notamment de langue.",
+       "Ce diplôme d’État confère le grade de licence."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Ces règles viennent de textes officiels, valables pour la France.",
+       "Deux auteurs jugent la santé mentale très peu présente dans la formation (Anton et Artigau, 2021).",
+       "Leur constat est antérieur à l’arrêté de 2025."
+      ]
+     },
+     "sources": [
+      "casf_l411_1",
+      "casf_l411_3",
+      "casf_d451_29",
+      "casf_diplomes",
+      "arrete2025",
+      "anton2021"
+     ]
+    },
+    {
+     "titre": "L’évaluation regarde toute la situation sociale",
+     "texte": [
+      "L’assistant social regarde la vie entière de la personne.",
+      "Il cherche les droits à ouvrir ou à garder.",
+      "Il étudie les ressources, le logement et le travail.",
+      "Il repère aussi les proches et les soutiens."
+     ],
+     "schema": {
+      "type": "reseau",
+      "titre": "Les domaines d’une évaluation sociale",
+      "centre": "La situation",
+      "autour": [
+       "Droits",
+       "Ressources",
+       "Logement",
+       "Travail",
+       "Proches",
+       "Santé"
+      ]
+     },
+     "detail": {
+      "titre": "Des exemples de droits à vérifier",
+      "texte": [
+       "L’AAH, allocation aux adultes handicapés, est une ressource possible.",
+       "La MDPH, maison départementale des personnes handicapées, reçoit des demandes liées au handicap.",
+       "La complémentaire santé solidaire concerne les frais de soins.",
+       "La domiciliation s’adresse aux personnes sans domicile stable.",
+       "Chaque droit a ses conditions. Vérifiez la fiche officielle à jour."
+      ]
+     },
+     "critique": {
+      "force": 1,
+      "texte": [
+       "Ces domaines décrivent une pratique. Aucune étude citée ici ne les valide comme grille.",
+       "Un manuel britannique cite l’argent, les aides et le logement (McKnight et coll., 2019).",
+       "Deux autrices françaises décrivent des activités variées, adaptées à chaque parcours (Baesa et Manjon, 2021).",
+       "Ce sont des descriptions de la pratique, pas des évaluations."
+      ]
+     },
+     "sources": [
+      "mcknight2019",
+      "baesa2021",
+      "aah",
+      "mdph",
+      "c2s",
+      "domiciliation"
+     ]
+    },
+    {
+     "titre": "Le projet se construit avec la personne",
+     "texte": [
+      "La personne dit ce qui compte pour elle.",
+      "L’assistant social explique les choix possibles.",
+      "Il agit avec elle, l’équipe et les partenaires."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Un projet construit à deux",
+      "items": [
+       {
+        "titre": "Écouter",
+        "texte": "Les attentes de la personne"
+       },
+       {
+        "titre": "Évaluer",
+        "texte": "La situation et les urgences"
+       },
+       {
+        "titre": "Choisir",
+        "texte": "Des objectifs décidés ensemble"
+       },
+       {
+        "titre": "Agir",
+        "texte": "Avec l’équipe et les partenaires"
+       },
+       {
+        "titre": "Revoir",
+        "texte": "Ajuster si la situation change"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "La place dans l’équipe",
+      "texte": [
+       "Un décret autorise des échanges entre soignants et assistants sociaux, sous conditions.",
+       "Une description française cite le travail avec l’équipe, les familles et les partenaires.",
+       "Un manuel britannique place aussi l’assistant social dans une équipe de plusieurs métiers.",
+       "Dans l’essai Un chez-soi d’abord, l’équipe réunissait plusieurs métiers et un pair aidant.",
+       "On y trouvait un travailleur social, un infirmier, un médecin et un psychiatre."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "Un essai américain a formé des équipes à planifier avec la personne (Stanhope et coll., 2013).",
+       "La prise des médicaments et la présence aux rendez-vous se sont améliorées.",
+       "Une revue Cochrane sur la décision partagée juge la plupart des preuves faibles (Aoki et coll., 2022).",
+       "Ces travaux n’évaluent pas le travail social seul, ni le contexte français."
+      ]
+     },
+     "sources": [
+      "baesa2021",
+      "mcknight2019",
+      "decret2016_994",
+      "tinland2020",
+      "stanhope2013",
+      "aoki2022"
+     ]
+    },
+    {
+     "titre": "Les conditions de vie pèsent sur la santé mentale",
+     "texte": [
+      "Le revenu, le quartier et les liens sociaux comptent.",
+      "Les chercheurs parlent de déterminants sociaux de la santé mentale.",
+      "La cause et l’effet sont parfois difficiles à séparer."
+     ],
+     "schema": {
+      "type": "reseau",
+      "titre": "Les familles de facteurs étudiées",
+      "centre": "Santé mentale",
+      "autour": [
+       "Démographie",
+       "Économie",
+       "Quartier",
+       "Événements de l’environnement",
+       "Société et culture"
+      ]
+     },
+     "detail": {
+      "titre": "Ce que couvrent deux grandes synthèses",
+      "texte": [
+       "Une revue de revues a réuni 289 articles (Lund et coll., 2018).",
+       "Elle classe les facteurs en 5 domaines.",
+       "Un autre article propose des actions de prévention sur ces facteurs (Kirkbride et coll., 2024).",
+       "Il s’appuie surtout sur des travaux de pays riches."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "Les associations sont très documentées.",
+       "Une association ne prouve pas toujours une cause.",
+       "Ces synthèses ne sont pas propres à la France."
+      ]
+     },
+     "sources": [
+      "lund2018",
+      "kirkbride2024"
+     ]
+    },
+    {
+     "titre": "Dettes et troubles psychiques vont souvent ensemble",
+     "texte": [
+      "Les personnes endettées ont plus souvent un trouble psychique.",
+      "Les études ne disent pas lequel entraîne l’autre.",
+      "Parler d’argent fait partie de l’évaluation sociale."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Ce que les études permettent de dire",
+      "colonnes": [
+       {
+        "titre": "Observé",
+        "items": [
+         "Plus de troubles psychiques",
+         "Plus de dépression",
+         "Plus de suicides"
+        ]
+       },
+       {
+        "titre": "Non établi",
+        "items": [
+         "Le sens de la cause",
+         "L’effet d’un conseil sur les dettes"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Les chiffres de la méta-analyse",
+      "texte": [
+       "La revue réunit 65 articles sur les dettes personnelles sans garantie (Richardson et coll., 2013).",
+       "Le rapport de cotes pour un trouble mental est de 3,24.",
+       "Ce rapport compare des chances. Il ne compte pas des personnes.",
+       "Il ne dit pas que la dette explique le trouble."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "La majorité des études va dans le même sens. La causalité reste difficile à établir.",
+       "Une revue a trouvé un seul essai de conseil sur les dettes, sans effet (Moore et coll., 2017).",
+       "Peu de participants avaient utilisé ce conseil.",
+       "Un essai britannique s’est arrêté, faute d’assez de participants (Gabbay et coll., 2017)."
+      ]
+     },
+     "sources": [
+      "richardson2013",
+      "moore2017",
+      "gabbay2017"
+     ]
+    },
+    {
+     "titre": "Le conseil en droits apporte des gains financiers",
+     "texte": [
+      "Des conseillers en droits travaillent parfois dans des lieux de soins.",
+      "Des personnes obtiennent alors des aides auxquelles elles avaient droit.",
+      "L’effet sur la santé est moins certain."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux résultats de force différente",
+      "colonnes": [
+       {
+        "titre": "Argent",
+        "items": [
+         "Gains retrouvés par les revues",
+         "Plus de sécurité financière"
+        ]
+       },
+       {
+        "titre": "Santé",
+        "items": [
+         "Santé mentale parfois meilleure",
+         "Études souvent fragiles"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce que disent 3 revues",
+      "texte": [
+       "En 2006, une revue réunit 55 études. Seules 7 ont un groupe de comparaison (Adams et coll.).",
+       "Elle voit des gains d’argent, mais peu de preuves sur la santé.",
+       "En 2022, une revue de 14 études britanniques voit plus de sécurité financière (Reece et coll.).",
+       "Une autre voit des progrès de santé mentale, mal expliqués (Young et Bates, 2022)."
+      ]
+     },
+     "critique": {
+      "force": 2,
+      "texte": [
+       "La qualité des études est jugée globalement faible.",
+       "Les 2 revues récentes portent sur le Royaume-Uni et des publics variés.",
+       "Elles ne visent pas les personnes suivies en psychiatrie en France."
+      ]
+     },
+     "sources": [
+      "adams2006",
+      "reece2022",
+      "young2022"
+     ]
+    },
+    {
+     "titre": "Logement et emploi accompagnés ont des essais favorables",
+     "texte": [
+      "Un essai français a proposé un logement et une équipe.",
+      "Il visait des personnes mal logées ou sans abri, aux troubles sévères.",
+      "Le groupe logé a passé moins de jours à l’hôpital.",
+      "Ses symptômes n’ont pas différé."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux formes d’accompagnement",
+      "colonnes": [
+       {
+        "titre": "Logement d’abord",
+        "items": [
+         "Logement plus stable",
+         "Moins de jours à l’hôpital",
+         "Pas d’écart sur les symptômes"
+        ]
+       },
+       {
+        "titre": "Emploi accompagné",
+        "items": [
+         "Plus d’accès à l’emploi",
+         "Emploi gardé plus longtemps",
+         "Effet sur la santé incertain"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "L’essai Un chez-soi d’abord et l’emploi accompagné",
+      "texte": [
+       "L’essai a tiré au sort 703 personnes dans 4 villes (Tinland et coll., 2020).",
+       "Elles vivaient avec une schizophrénie ou un trouble bipolaire.",
+       "À 2 ans, les passages aux urgences ne différaient pas.",
+       "À 4 ans, la consommation d’alcool était plus élevée dans le groupe logé (Loubière et coll., 2022).",
+       "Un décret de 2016 a créé un dispositif appelé Un chez-soi d’abord.",
+       "L’emploi accompagné multiplie par 1,63 la probabilité d’un emploi ordinaire (Frederick et VanderWeele, 2019)."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "L’essai français est randomisé. Les participants et les enquêteurs connaissaient le groupe.",
+       "La méta-analyse sur l’emploi ne montre pas d’effet net sur la santé mentale.",
+       "Ces essais évaluent des programmes entiers, pas le seul travail social."
+      ]
+     },
+     "sources": [
+      "tinland2020",
+      "loubiere2022",
+      "frederick2019",
+      "decret_chezsoi"
+     ]
+    }
+   ],
+   "messages": [
+    "L’assistant social évalue toute la situation, avec la personne.",
+    "Les conditions de vie et la santé mentale sont liées.",
+    "L’aide au logement et à l’emploi a des essais favorables."
+   ],
+   "quiz": [
+    {
+     "question": "Que réserve l’article L. 411-1 du code de l’action sociale ?",
+     "choix": [
+      "Les visites à domicile",
+      "Le titre d’assistant de service social",
+      "Toute aide dans les démarches"
+     ],
+     "bonne": 1,
+     "explication": "Il réserve ce titre et ces emplois aux personnes diplômées ou autorisées.",
+     "sources": [
+      "casf_l411_1"
+     ]
+    },
+    {
+     "question": "Qu’est-ce qui a baissé avec le logement d’abord en France ?",
+     "choix": [
+      "Les jours passés à l’hôpital",
+      "Les symptômes psychiques",
+      "Les passages aux urgences"
+     ],
+     "bonne": 0,
+     "explication": "Les symptômes et les passages aux urgences n’ont pas différé.",
+     "sources": [
+      "tinland2020"
+     ]
+    },
+    {
+     "question": "Que montrent les revues sur le conseil en droits dans les soins ?",
+     "choix": [
+      "Une guérison des troubles",
+      "Aucun effet financier",
+      "Des gains d’argent et un effet incertain sur la santé"
+     ],
+     "bonne": 2,
+     "explication": "Les gains financiers sont mieux établis que les effets sur la santé.",
+     "sources": [
+      "adams2006",
+      "reece2022"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "secret",
+   "titre": "Le secret protège la personne et connaît des limites",
+   "piece": "cadenas",
+   "objectifs": [
+    "Distinguer ce que la loi permet et ce qu’elle oblige.",
+    "Choisir les informations à partager avec une équipe.",
+    "Donner le bon numéro en cas de danger."
+   ],
+   "vrai_faux": [
+    {
+     "affirmation": "Le secret interdit tout échange dans une équipe de soins.",
+     "reponse": false,
+     "explication": "La loi permet un partage limité au nécessaire, avec information.",
+     "sources": [
+      "csp_l1110_4"
+     ]
+    },
+    {
+     "affirmation": "La personne peut s’opposer au partage de ses informations.",
+     "reponse": true,
+     "explication": "Elle en est informée et peut s’opposer à tout moment.",
+     "sources": [
+      "csp_l1110_4"
+     ]
+    },
+    {
+     "affirmation": "L’exception sur les violences conjugales vise aussi l’assistant social.",
+     "reponse": false,
+     "explication": "Le texte cite le médecin et les professionnels de santé.",
+     "sources": [
+      "cp_226_14"
+     ]
+    }
+   ],
+   "cas": {
+    "situation": [
+     "Mme L. est suivie en psychiatrie.",
+     "Elle a un fils de 8 ans.",
+     "Elle confie à l’assistante sociale des coups de son compagnon.",
+     "Elle demande de n’en parler à personne."
+    ],
+    "question": "Qu’est-ce qui reste secret, et que faut-il transmettre ?",
+    "suite": [
+     "Le lendemain, Mme L. dit que tout va mieux.",
+     "Son fils dit à l’école qu’il a peur de rentrer."
+    ],
+    "issue": [
+     "La peur de l’enfant appelle une évaluation sans délai.",
+     "L’inquiétude pour l’enfant est transmise au département.",
+     "La loi le permet. Selon la mission exercée, elle l’impose.",
+     "Mme L. en est informée, sauf si cela nuit à l’enfant.",
+     "Seuls les faits utiles à la protection de l’enfant sont transmis.",
+     "Elle reçoit le 3919 et des repères pour se protéger.",
+     "En danger immédiat, il faut appeler le 17 ou le 112."
+    ],
+    "incertain": [
+     "La gravité du danger pour Mme L. reste à évaluer.",
+     "La mission exercée peut créer une obligation de transmettre.",
+     "L’équipe et un juriste peuvent aider à décider."
+    ]
+   },
+   "ecrans": [
+    {
+     "titre": "Les assistants sociaux sont tenus au secret",
+     "texte": [
+      "La loi protège ce que la personne confie.",
+      "Elle impose le secret aux assistants de service social.",
+      "Violer ce secret est un délit."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Trois articles à connaître",
+      "entetes": [
+       "Article",
+       "Ce qu’il dit"
+      ],
+      "lignes": [
+       [
+        "CASF, L. 411-3",
+        "Assistants sociaux tenus au secret"
+       ],
+       [
+        "Code pénal, 226-13",
+        "1 an de prison, amende"
+       ],
+       [
+        "Code pénal, 226-14",
+        "Les exceptions au secret"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Le secret et la protection de l’enfance",
+      "texte": [
+       "L’article L. 411-3 renvoie aux articles 226-13 et 226-14 du code pénal.",
+       "Il vise aussi les étudiants qui préparent ce métier.",
+       "Il protège aussi certaines transmissions sur des mineurs en danger.",
+       "Elles vont à la justice ou aux services chargés de la protection de l’enfance.",
+       "La santé, la sécurité, la moralité ou l’éducation du mineur sont alors compromises."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Il s’agit de textes de loi, valables pour la France.",
+       "Les situations limites demandent l’avis d’un juriste."
+      ]
+     },
+     "sources": [
+      "casf_l411_3",
+      "cp_226_13",
+      "csp_l1110_4",
+      "onpe2014"
+     ]
+    },
+    {
+     "titre": "Dans l’équipe de soins, le partage reste limité",
+     "texte": [
+      "L’équipe peut partager des informations utiles aux soins.",
+      "Le partage se limite au strict nécessaire.",
+      "La personne en est informée et peut s’y opposer."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Quatre questions avant de partager",
+      "items": [
+       {
+        "titre": "Utile",
+        "texte": "Est-ce nécessaire au suivi ?"
+       },
+       {
+        "titre": "Équipe",
+        "texte": "Le destinataire en fait-il partie ?"
+       },
+       {
+        "titre": "Information",
+        "texte": "La personne est-elle prévenue ?"
+       },
+       {
+        "titre": "Refus",
+        "texte": "S’est-elle opposée ?"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Qui forme l’équipe de soins",
+      "texte": [
+       "L’article L. 1110-12 du code de la santé publique la définit.",
+       "Ses membres participent directement à la prise en charge du même patient.",
+       "Ils exercent dans la même structure ou sont reconnus par le patient.",
+       "Ou ils forment un ensemble organisé, avec au moins un professionnel de santé.",
+       "L’article R. 1110-2 cite les assistants de service social parmi les professionnels autorisés à échanger.",
+       "Chacun reste dans la limite de ses missions."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "La règle vient de la loi et d’un décret de 2016.",
+       "Le décret demande de tenir compte des recommandations de la Haute Autorité de santé.",
+       "Juger ce qui est strictement nécessaire reste un choix délicat."
+      ]
+     },
+     "sources": [
+      "csp_l1110_4",
+      "csp_l1110_12",
+      "decret2016_994"
+     ]
+    },
+    {
+     "titre": "Hors de l’équipe, le partage demande un consentement",
+     "texte": [
+      "Hors de l’équipe de soins, la règle est plus stricte.",
+      "Sauf exception de la loi, la personne doit consentir avant.",
+      "Elle peut s’y opposer à tout moment."
+     ],
+     "schema": {
+      "type": "comparaison",
+      "titre": "Deux situations de partage",
+      "colonnes": [
+       {
+        "titre": "Même équipe de soins",
+        "items": [
+         "Informer la personne",
+         "Elle peut s’opposer",
+         "Partager le strict nécessaire"
+        ]
+       },
+       {
+        "titre": "Hors de cette équipe",
+        "items": [
+         "Consentement avant le partage",
+         "Elle peut s’opposer",
+         "Partager le strict nécessaire"
+        ]
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Échange, partage et urgence",
+      "texte": [
+       "La loi distingue l’échange entre professionnels et le partage au sein d’une équipe.",
+       "Un échange entre soin et social suppose d’informer la personne, avant.",
+       "Elle apprend la nature des informations et qui les recevra.",
+       "Seules l’urgence ou l’impossibilité de l’informer dispensent de cette information.",
+       "Elle est alors informée dès que son état le permet.",
+       "Un bailleur ou un employeur ne figure pas parmi les professionnels listés."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "La frontière entre échange et partage est technique.",
+       "En cas de doute, demandez l’accord de la personne et notez-le.",
+       "Cet accord ne permet pas d’informer n’importe qui."
+      ]
+     },
+     "sources": [
+      "csp_l1110_4",
+      "decret2016_994"
+     ]
+    },
+    {
+     "titre": "La loi permet de parler dans certains cas",
+     "texte": [
+      "Des exceptions autorisent à révéler une information secrète.",
+      "Une permission n’oblige pas à parler.",
+      "Un signalement fait de bonne foi est protégé."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Des permissions utiles en service social",
+      "entetes": [
+       "Situation",
+       "Destinataire",
+       "Texte"
+      ],
+      "lignes": [
+       [
+        "Sévices sur un mineur",
+        "Justice, médecin ou administration",
+        "Code pénal 226-14, 1°"
+       ],
+       [
+        "Adulte incapable de se protéger",
+        "Justice, médecin ou administration",
+        "Code pénal 226-14, 1°"
+       ],
+       [
+        "Personne dangereuse et armée",
+        "Préfet",
+        "Code pénal 226-14, 4°"
+       ],
+       [
+        "Protection d’un enfant",
+        "Professionnels de cette protection",
+        "CASF, L. 226-2-2"
+       ],
+       [
+        "Adulte vulnérable maltraité",
+        "Cellule de l’agence de santé",
+        "CASF, L. 119-2"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Les conditions de chaque permission",
+      "texte": [
+       "Le 1° vise des privations ou des sévices, y compris sexuels.",
+       "La victime est mineure, ou ne peut se protéger à cause de son âge ou d’une incapacité.",
+       "Le 4° concerne les professionnels de santé ou de l’action sociale.",
+       "La personne qui les consulte est dangereuse pour elle ou autrui.",
+       "Ils savent qu’elle a une arme ou dit vouloir en acquérir.",
+       "À Paris, le préfet de police reçoit ce signalement.",
+       "L’article L. 226-2-2 permet un partage limité pour protéger un enfant.",
+       "Les parents sont informés avant.",
+       "L’enfant aussi, selon son âge et sa maturité.",
+       "Aucune information préalable si elle est contraire à l’intérêt de l’enfant."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "La loi dit ce qui est permis, pas toujours ce qui est le plus juste.",
+       "Fin 2026, des textes en discussion pourraient changer ces règles.",
+       "Aucune sanction ne frappe un signalement conforme, sauf mauvaise foi établie.",
+       "Depuis 2024, la loi demande à chacun de signaler une maltraitance.",
+       "Elle vise les adultes vulnérables par leur âge ou leur handicap.",
+       "Une cellule de l’agence régionale de santé reçoit ces signalements.",
+       "Les personnes tenues au secret ont le droit de la saisir.",
+       "Le 3133 aide aussi à signaler."
+      ]
+     },
+     "sources": [
+      "cp_226_14",
+      "casf_l119_2",
+      "casf_l226_2",
+      "s3133"
+     ]
+    },
+    {
+     "titre": "La loi impose parfois d’agir",
+     "texte": [
+      "Porter secours à une personne en danger reste obligatoire.",
+      "Ce devoir vaut si l’aide est sans risque pour chacun.",
+      "Aider, c’est agir soi-même ou appeler des secours.",
+      "Le secret ne dispense pas de ce devoir.",
+      "La protection de l’enfance impose aussi des transmissions rapides."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Devoir ou non en service social",
+      "entetes": [
+       "Texte",
+       "Règle"
+      ],
+      "lignes": [
+       [
+        "Porter secours, code pénal 223-6",
+        "Obligatoire si sans risque, même avec le secret"
+       ],
+       [
+        "Dénoncer, code pénal 434-3",
+        "Pas imposé aux personnes au secret"
+       ],
+       [
+        "Transmettre, CASF L. 226-2-1",
+        "Obligatoire en protection de l’enfance"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Ce que couvrent ces 3 articles",
+      "texte": [
+       "Selon une note du Sénat, l’article 223-6 vise aussi les professionnels au secret.",
+       "Ils doivent agir si un enfant court un danger grave et imminent.",
+       "L’article 434-3 punit le fait de ne pas signaler certaines violences ou privations.",
+       "Il protège les mineurs et les personnes qui ne peuvent se protéger.",
+       "Les personnes tenues au secret sont exceptées, sauf si une loi dit autrement.",
+       "L’article L. 226-2-1 vise les personnes qui mettent en œuvre la protection de l’enfance.",
+       "Il vise aussi celles qui y apportent leur concours.",
+       "Elles transmettent sans délai au département toute information préoccupante.",
+       "Les parents sont informés avant, sauf intérêt contraire de l’enfant.",
+       "La CRIP, cellule départementale, recueille les informations préoccupantes."
+      ]
+     },
+     "critique": {
+      "force": 3,
+      "texte": [
+       "La lecture de l’article 223-6 vient d’une note parlementaire de 2020.",
+       "La situation d’un assistant social en psychiatrie peut se discuter.",
+       "Demandez un avis juridique avant de conclure à une obligation de transmettre."
+      ]
+     },
+     "sources": [
+      "cp_223_6",
+      "cp_434_3",
+      "casf_l226_2",
+      "senat2020"
+     ]
+    },
+    {
+     "titre": "Violences conjugales : une exception réservée aux soignants",
+     "texte": [
+      "Un médecin ou un professionnel de santé peut alerter le procureur.",
+      "La vie d’une victime majeure doit être en danger immédiat.",
+      "L’emprise de l’auteur doit l’empêcher de se protéger.",
+      "Cette exception ne cite pas l’assistant social."
+     ],
+     "schema": {
+      "type": "etapes",
+      "titre": "Que faire face à des violences",
+      "items": [
+       {
+        "titre": "Écouter",
+        "texte": "Croire et ne pas juger"
+       },
+       {
+        "titre": "Évaluer",
+        "texte": "Mesurer le danger avec elle"
+       },
+       {
+        "titre": "Urgence",
+        "texte": "Appeler le 17 ou le 112"
+       },
+       {
+        "titre": "Informer",
+        "texte": "Donner le 3919"
+       },
+       {
+        "titre": "Enfants",
+        "texte": "Penser à leur protection"
+       }
+      ]
+     },
+     "detail": {
+      "titre": "Ce qui reste possible en service social",
+      "texte": [
+       "Le 3° de l’article 226-14 cite le médecin et tout autre professionnel de santé.",
+       "Ce soignant cherche l’accord de la victime. À défaut, il l’informe du signalement.",
+       "Le 1° reste ouvert si la victime ne peut se protéger à cause d’une incapacité.",
+       "Alerter un soignant de l’équipe peut se discuter, avec information de la victime.",
+       "Un enfant exposé aux violences peut justifier une information préoccupante."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "La différence entre soignant et assistant social vient du texte lui-même.",
+       "Les situations réelles sont souvent moins nettes que ces catégories.",
+       "Devant un doute, demandez vite un avis juridique."
+      ]
+     },
+     "sources": [
+      "cp_226_14",
+      "numeros",
+      "annuaire_3919"
+     ]
+    },
+    {
+     "titre": "Chaque danger a son numéro",
+     "texte": [
+      "En danger immédiat, appelez le 17, le 15 ou le 112.",
+      "Le 3919 n’est pas un numéro d’urgence.",
+      "Depuis mars 2026, le 3133 remplace le 3977."
+     ],
+     "schema": {
+      "type": "tableau",
+      "titre": "Les numéros à connaître",
+      "entetes": [
+       "Numéro",
+       "Pour",
+       "Horaires"
+      ],
+      "lignes": [
+       [
+        "15 ou 112",
+        "Urgence vitale",
+        "Jour et nuit"
+       ],
+       [
+        "17",
+        "Police ou gendarmerie",
+        "En urgence"
+       ],
+       [
+        "114",
+        "Urgence par écrit ou surdité",
+        "Jour et nuit"
+       ],
+       [
+        "119",
+        "Enfant en danger",
+        "Jour et nuit"
+       ],
+       [
+        "3919",
+        "Violences faites aux femmes",
+        "Jour et nuit"
+       ],
+       [
+        "3114",
+        "Prévention du suicide",
+        "Jour et nuit"
+       ],
+       [
+        "3133",
+        "Adulte vulnérable maltraité",
+        "De 9 h à 20 h"
+       ]
+      ]
+     },
+     "detail": {
+      "titre": "Ce que font ces services",
+      "texte": [
+       "Le 119 est gratuit et confidentiel. Il sert aussi aux adultes inquiets pour un enfant.",
+       "Le 3919 est gratuit et anonyme. Il écoute les femmes victimes et les témoins.",
+       "Le 3133 est gratuit, 7 jours sur 7. Il peut transmettre un signalement.",
+       "Le 114 reçoit les SMS des victimes qui ne peuvent pas parler."
+      ]
+     },
+     "critique": {
+      "force": 4,
+      "texte": [
+       "Numéros et horaires viennent de pages officielles, à la date de fin 2026.",
+       "Ils peuvent changer."
+      ]
+     },
+     "sources": [
+      "numeros",
+      "annuaire_3919",
+      "s3133"
+     ]
+    }
+   ],
+   "messages": [
+    "Le secret est la règle, avec des exceptions prévues par la loi.",
+    "Partagez le strict nécessaire et informez la personne, sauf exception légale.",
+    "Porter secours à une personne en danger reste obligatoire."
+   ],
+   "quiz": [
+    {
+     "question": "Que risque une violation du secret professionnel ?",
+     "choix": [
+      "Un simple rappel à l’ordre",
+      "1 an de prison et 15 000 euros d’amende",
+      "Aucune sanction"
+     ],
+     "bonne": 1,
+     "explication": "Ce sont les peines maximales prévues par l’article 226-13.",
+     "sources": [
+      "cp_226_13"
+     ]
+    },
+    {
+     "question": "Que faut-il avant un partage hors de l’équipe de soins ?",
+     "choix": [
+      "Le consentement de la personne",
+      "L’accord du préfet",
+      "L’avis de la famille"
+     ],
+     "bonne": 0,
+     "explication": "La loi demande un consentement préalable.",
+     "sources": [
+      "csp_l1110_4"
+     ]
+    },
+    {
+     "question": "Quel numéro concerne un enfant en danger ?",
+     "choix": [
+      "Le 3133",
+      "Le 3919",
+      "Le 119",
+      "Le 3114"
+     ],
+     "bonne": 2,
+     "explication": "Le 119 répond jour et nuit, gratuitement.",
+     "sources": [
+      "numeros"
+     ]
+    }
+   ],
+   "droit": true
+  }
+ ],
+ "glossaire": {
+  "déterminants sociaux": "Conditions de vie qui influencent la santé.",
+  "assistant de service social": "Professionnel diplômé qui accompagne les personnes dans leurs difficultés sociales.",
+  "secret professionnel": "Devoir de ne pas révéler ce qui est appris par son métier.",
+  "CASF": "Code de l’action sociale et des familles.",
+  "AAH": "Allocation aux adultes handicapés.",
+  "MDPH": "Maison départementale des personnes handicapées.",
+  "domiciliation": "Adresse administrative pour une personne sans domicile stable.",
+  "pair aidant": "Personne qui a connu des troubles psychiques et soutient les autres.",
+  "méta-analyse": "Calcul qui rassemble les résultats de plusieurs études.",
+  "randomisé": "Essai où le hasard décide du groupe de chaque personne.",
+  "rapport de cotes": "Mesure qui compare les chances d’un événement entre deux groupes.",
+  "équipe de soins": "Professionnels qui participent directement à la prise en charge d’un même patient.",
+  "consentement": "Accord libre donné par une personne informée.",
+  "préfet": "Représentant de l’État dans le département.",
+  "procureur": "Magistrat qui reçoit les signalements et peut saisir la justice.",
+  "information préoccupante": "Information sur un mineur en danger ou en risque de l’être.",
+  "CRIP": "Cellule de recueil des informations préoccupantes, au département.",
+  "signalement": "Transmission d’une situation de danger à une autorité.",
+  "emprise": "Contrôle exercé sur une personne, qui l’empêche d’agir librement."
+ },
+ "sources": {
+  "casf_l411_1": {
+   "apa": "Code de l’action sociale et des familles, art. L411-1 (version en vigueur depuis le 24 décembre 2016). Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033678861",
+   "doi": null,
+   "nature": "loi",
+   "court": "CASF, L. 411-1",
+   "droit": true
+  },
+  "casf_l411_3": {
+   "apa": "Code de l’action sociale et des familles, art. L411-3 (version en vigueur depuis le 1er janvier 2009). Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006797838/",
+   "doi": null,
+   "nature": "loi",
+   "court": "CASF, L. 411-3",
+   "droit": true
+  },
+  "casf_diplomes": {
+   "apa": "Code de l’action sociale et des familles, art. D451-28-1 à D451-57-2, formations et diplômes du travail social conférant le grade de licence. Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000037329065/",
+   "doi": null,
+   "nature": "loi",
+   "court": "CASF, diplômes du travail social",
+   "droit": true
+  },
+  "casf_d451_29": {
+   "apa": "Code de l’action sociale et des familles, art. D451-29 à D451-29-1, diplôme d’État d’assistant de service social. Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074069/LEGISCTA000037340646/",
+   "doi": null,
+   "nature": "loi",
+   "court": "CASF, D. 451-29",
+   "droit": true
+  },
+  "mcknight2019": {
+   "apa": "McKnight, R. F., Price, J., & Geddes, J. R. (2019). Social treatments [chapitre de livre]. Dans Psychiatry (5e éd.). Oxford University Press. https://doi.org/10.1093/oso/9780198754008.003.0021",
+   "url": "https://doi.org/10.1093/oso/9780198754008.003.0021",
+   "doi": "10.1093/oso/9780198754008.003.0021",
+   "nature": "livre"
+  },
+  "arrete2025": {
+   "apa": "Arrêté du 6 octobre 2025 relatif au diplôme d’État d’assistant de service social. Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052384266",
+   "doi": null,
+   "nature": "loi",
+   "court": "Arrêté du 6 octobre 2025",
+   "droit": true
+  },
+  "casf_l119_2": {
+   "apa": "Loi n° 2024-317 du 8 avril 2024, art. 13, créant l’art. L119-2 du code de l’action sociale et des familles. Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000049385912",
+   "doi": null,
+   "nature": "loi",
+   "court": "CASF, L. 119-2",
+   "droit": true
+  },
+  "casf_l226_2": {
+   "apa": "Code de l’action sociale et des familles, art. L226-2-1 et L226-2-2. Texte consolidé reproduit par action-sociale.org.",
+   "url": "https://www.action-sociale.org/Ressources/Reglementation/casf_aide_sociale/LEGISCTA000019282499/Legislatif.html",
+   "doi": null,
+   "nature": "loi",
+   "court": "CASF, L. 226-2-1 et 226-2-2",
+   "droit": true
+  },
+  "cp_223_6": {
+   "apa": "Code pénal, art. 223-6 (version en vigueur depuis le 6 août 2018). Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070719/LEGISCTA000006165289/",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code pénal, 223-6",
+   "droit": true
+  },
+  "cp_434_3": {
+   "apa": "Code pénal, art. 434-3 (version en vigueur depuis le 6 août 2018). Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037289453",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code pénal, 434-3",
+   "droit": true
+  },
+  "cp_226_14": {
+   "apa": "Code pénal, art. 226-14 (version en vigueur depuis le 12 mai 2024). Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532171",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code pénal, 226-14",
+   "droit": true
+  },
+  "csp_l1110_4": {
+   "apa": "Code de la santé publique, art. L1110-4 (version en vigueur depuis le 4 août 2021). Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031929082",
+   "doi": null,
+   "nature": "loi",
+   "court": "CSP, L. 1110-4",
+   "droit": true
+  },
+  "csp_l1110_12": {
+   "apa": "Code de la santé publique, art. L1110-12 (version en vigueur depuis le 28 janvier 2016). Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031919050",
+   "doi": null,
+   "nature": "loi",
+   "court": "CSP, L. 1110-12",
+   "droit": true
+  },
+  "decret2016_994": {
+   "apa": "Décret n° 2016-994 du 20 juillet 2016 relatif aux conditions d’échange et de partage d’informations entre professionnels de santé et autres professionnels des champs social et médico-social (art. R1110-1 à R1110-3 du code de la santé publique). Journal officiel de la République française.",
+   "url": "https://affairesjuridiques.aphp.fr/textes/decret-n-2016-994-du-20-juillet-2016-relatif-aux-conditions-dechange-et-de-partage-dinformations-entre-professionnels-de-sante-et-autres-professionnels-des-champs-social-et-medico-social-et/",
+   "doi": null,
+   "nature": "loi",
+   "court": "Décret 2016-994",
+   "droit": true
+  },
+  "decret_chezsoi": {
+   "apa": "Décret n° 2016-1940 du 28 décembre 2016 relatif aux dispositifs d’appartements de coordination thérapeutique « Un chez-soi d’abord ». Légifrance.",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033735512",
+   "doi": null,
+   "nature": "loi",
+   "court": "Décret 2016-1940",
+   "droit": true
+  },
+  "senat2020": {
+   "apa": "Sénat. (2020, 5 février). Articuler secret professionnel et devoir de signalement pour protéger les mineurs en danger. Note de synthèse n° DLC-114, liée au rapport n° 304 (2019-2020).",
+   "url": "https://www.senat.fr/rap/r19-304/r19-304-syn.pdf",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Sénat, 2020",
+   "droit": true
+  },
+  "onpe2014": {
+   "apa": "Enfance et Partage. (2014, septembre). Agir contre la maltraitance : guide juridique. Diffusé par l’Observatoire national de la protection de l’enfance.",
+   "url": "https://onpe.france-enfance-protegee.fr/wp-content/uploads/2023/12/guide_juridique_agir_contre_la_maltraitance_leger.pdf",
+   "doi": null,
+   "nature": "livre",
+   "court": "Enfance et Partage, 2014",
+   "droit": true
+  },
+  "numeros": {
+   "apa": "Service-Public.gouv.fr. (2026, 3 décembre). Numéros d’urgence et d’écoute, fiche F33954.",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, 2026"
+  },
+  "annuaire_3919": {
+   "apa": "Service-Public.gouv.fr. (s. d.). Violences Femmes Info, 3919.",
+   "url": "https://lannuaire.service-public.gouv.fr/centres-contact/R17892",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, 3919"
+  },
+  "s3133": {
+   "apa": "Ministère chargé des Solidarités. (2026). Victime ou témoin de maltraitance envers un adulte vulnérable, j’appelle le 3133.",
+   "url": "https://solidarites.gouv.fr/3133-maltraitances",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Ministère des Solidarités, 2026"
+  },
+  "aah": {
+   "apa": "Mon Parcours Handicap. (s. d.). AAH : allocation aux adultes handicapés.",
+   "url": "https://www.monparcourshandicap.gouv.fr/aides/lallocation-aux-adultes-handicapes-aah",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Mon Parcours Handicap, AAH",
+   "droit": true
+  },
+  "mdph": {
+   "apa": "Service-Public.gouv.fr. (s. d.). Formulaire de demande, MDPH (cerfa n° 15692).",
+   "url": "https://www.formulaires.service-public.gouv.fr/cerfas/15692",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Service-Public, MDPH",
+   "droit": true
+  },
+  "c2s": {
+   "apa": "Complémentaire santé solidaire. (s. d.). Mes démarches.",
+   "url": "https://www.complementaire-sante-solidaire.gouv.fr/mes-demarches",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Complémentaire santé solidaire",
+   "droit": true
+  },
+  "domiciliation": {
+   "apa": "Ministère chargé des Solidarités. (s. d.). Domiciliation des personnes sans domicile stable.",
+   "url": "https://solidarites.gouv.fr/domiciliation-des-personnes-sans-domicile-stable",
+   "doi": null,
+   "nature": "page officielle",
+   "court": "Ministère des Solidarités, domiciliation",
+   "droit": true
+  },
+  "lund2018": {
+   "apa": "Lund, C., Brooke-Sumner, C., Baingana, F., Baron, E. C., Breuer, E., Chandra, P., Haushofer, J., Herrman, H., Jordans, M., Kieling, C., Medina-Mora, M. E., Morgan, E., Omigbodun, O., Tol, W., Patel, V., & Saxena, S. (2018). Social determinants of mental disorders and the Sustainable Development Goals: A systematic review of reviews. The Lancet Psychiatry, 5(4), 357-369. https://doi.org/10.1016/S2215-0366(18)30060-9",
+   "url": "https://doi.org/10.1016/S2215-0366(18)30060-9",
+   "doi": "10.1016/S2215-0366(18)30060-9",
+   "nature": "revue"
+  },
+  "kirkbride2024": {
+   "apa": "Kirkbride, J. B., Anglin, D. M., Colman, I., Dykxhoorn, J., Jones, P. B., Patalay, P., Pitman, A., Soneson, E., Steare, T., Wright, T., & Griffiths, S. L. (2024). The social determinants of mental health and disorder: Evidence, prevention and recommendations. World Psychiatry, 23(1), 58-90. https://doi.org/10.1002/wps.21160",
+   "url": "https://doi.org/10.1002/wps.21160",
+   "doi": "10.1002/wps.21160",
+   "nature": "revue"
+  },
+  "richardson2013": {
+   "apa": "Richardson, T., Elliott, P., & Roberts, R. (2013). The relationship between personal unsecured debt and mental and physical health: A systematic review and meta-analysis. Clinical Psychology Review, 33(8), 1148-1162. https://doi.org/10.1016/j.cpr.2013.08.009",
+   "url": "https://doi.org/10.1016/j.cpr.2013.08.009",
+   "doi": "10.1016/j.cpr.2013.08.009",
+   "nature": "meta-analysis"
+  },
+  "moore2017": {
+   "apa": "Moore, T. H. M., Kapur, N., Hawton, K., Richards, A., Metcalfe, C., & Gunnell, D. (2017). Interventions to reduce the impact of unemployment and economic hardship on mental health in the general population: A systematic review. Psychological Medicine, 47(6), 1062-1084. https://doi.org/10.1017/S0033291716002944",
+   "url": "https://doi.org/10.1017/S0033291716002944",
+   "doi": "10.1017/S0033291716002944",
+   "nature": "revue"
+  },
+  "gabbay2017": {
+   "apa": "Gabbay, M. B., Ring, A., Byng, R., Anderson, P., Taylor, R. S., Matthews, C., Harris, T., Berry, V., Byrne, P., Carter, E., Clarke, P., Cocking, L., Edwards, S., Emsley, R., Fornasiero, M., Frith, L., Harris, S., Huxley, P., Jones, S., ... Warner, M. (2017). Debt Counselling for Depression in Primary Care: An adaptive randomised controlled pilot trial (DeCoDer study). Health Technology Assessment, 21(35), 1-164. https://doi.org/10.3310/hta21350",
+   "url": "https://doi.org/10.3310/hta21350",
+   "doi": "10.3310/hta21350",
+   "nature": "etude"
+  },
+  "adams2006": {
+   "apa": "Adams, J., White, M., Moffatt, S., Howel, D., & Mackintosh, J. (2006). A systematic review of the health, social and financial impacts of welfare rights advice delivered in healthcare settings. BMC Public Health, 6, 81. https://doi.org/10.1186/1471-2458-6-81",
+   "url": "https://doi.org/10.1186/1471-2458-6-81",
+   "doi": "10.1186/1471-2458-6-81",
+   "nature": "revue"
+  },
+  "reece2022": {
+   "apa": "Reece, S., Sheldon, T. A., Dickerson, J., & Pickett, K. E. (2022). A review of the effectiveness and experiences of welfare advice services co-located in health settings: A critical narrative systematic review. Social Science & Medicine, 296, 114746. https://doi.org/10.1016/j.socscimed.2022.114746",
+   "url": "https://doi.org/10.1016/j.socscimed.2022.114746",
+   "doi": "10.1016/j.socscimed.2022.114746",
+   "nature": "revue"
+  },
+  "young2022": {
+   "apa": "Young, D., & Bates, G. (2022). Maximising the health impacts of free advice services in the UK: A mixed methods systematic review. Health & Social Care in the Community, 30(5), 1713-1725. https://doi.org/10.1111/hsc.13777",
+   "url": "https://doi.org/10.1111/hsc.13777",
+   "doi": "10.1111/hsc.13777",
+   "nature": "revue"
+  },
+  "tinland2020": {
+   "apa": "Tinland, A., Loubière, S., Boucekine, M., Boyer, L., Fond, G., Girard, V., & Auquier, P. (2020). Effectiveness of a housing support team intervention with a recovery-oriented approach on hospital and emergency department use by homeless people with severe mental illness: A randomised controlled trial. Epidemiology and Psychiatric Sciences, 29, e169. https://doi.org/10.1017/S2045796020000785",
+   "url": "https://doi.org/10.1017/S2045796020000785",
+   "doi": "10.1017/S2045796020000785",
+   "nature": "etude"
+  },
+  "loubiere2022": {
+   "apa": "Loubière, S., Lemoine, C., Boucekine, M., Boyer, L., Girard, V., Tinland, A., Auquier, P., & French Housing First Study Group. (2022). Housing First for homeless people with severe mental illness: Extended 4-year follow-up and analysis of recovery and housing stability from the randomized Un Chez Soi d’Abord trial. Epidemiology and Psychiatric Sciences, 31, e14. https://doi.org/10.1017/S2045796022000026",
+   "url": "https://doi.org/10.1017/S2045796022000026",
+   "doi": "10.1017/S2045796022000026",
+   "nature": "etude"
+  },
+  "frederick2019": {
+   "apa": "Frederick, D. E., & VanderWeele, T. J. (2019). Supported employment: Meta-analysis and review of randomized controlled trials of individual placement and support. PLOS ONE, 14(2), e0212208. https://doi.org/10.1371/journal.pone.0212208",
+   "url": "https://doi.org/10.1371/journal.pone.0212208",
+   "doi": "10.1371/journal.pone.0212208",
+   "nature": "meta-analysis"
+  },
+  "stanhope2013": {
+   "apa": "Stanhope, V., Ingoglia, C., Schmelter, B., & Marcus, S. C. (2013). Impact of person-centered planning and collaborative documentation on treatment adherence. Psychiatric Services, 64(1), 76-79. https://doi.org/10.1176/appi.ps.201100489",
+   "url": "https://doi.org/10.1176/appi.ps.201100489",
+   "doi": "10.1176/appi.ps.201100489",
+   "nature": "etude"
+  },
+  "aoki2022": {
+   "apa": "Aoki, Y., Yaju, Y., Utsumi, T., Sanyaolu, L., Storm, M., Takaesu, Y., Watanabe, K., Watanabe, N., Duncan, E., & Edwards, A. G. (2022). Shared decision-making interventions for people with mental health conditions. Cochrane Database of Systematic Reviews, 11, CD007297. https://doi.org/10.1002/14651858.CD007297.pub3",
+   "url": "https://doi.org/10.1002/14651858.CD007297.pub3",
+   "doi": "10.1002/14651858.CD007297.pub3",
+   "nature": "revue"
+  },
+  "baesa2021": {
+   "apa": "Baesa, G., & Manjon, A. (2021). Le service social hospitalier à la croisée des chemins. Pratiques en santé mentale, 66(4), 39-44. https://doi.org/10.3917/psm.204.0039",
+   "url": "https://doi.org/10.3917/psm.204.0039",
+   "doi": "10.3917/psm.204.0039",
+   "nature": "etude"
+  },
+  "anton2021": {
+   "apa": "Anton, A., & Artigau, P. (2021). La formation en santé mentale des assistants de services sociaux : une pertinence questionnée. Pratiques en santé mentale, 66(4), 45-50. https://doi.org/10.3917/psm.204.0045",
+   "url": "https://doi.org/10.3917/psm.204.0045",
+   "doi": "10.3917/psm.204.0045",
+   "nature": "etude"
+  },
+  "cp_226_13": {
+   "apa": "Code pénal, art. 226-13. Texte reproduit par l’Ordre des masseurs-kinésithérapeutes de la Gironde (2023).",
+   "url": "https://gironde.ordremk.fr/files/2023/05/annexe-5-Dispositions-du-code-penal-relatives-au-secret-professionnel-1.pdf",
+   "doi": null,
+   "nature": "loi",
+   "court": "Code pénal, 226-13",
+   "droit": true
+  }
+ },
+ "mentions": "Cours écrit pour fenohasina.fr par le Dr Fenohasina. Licence CC BY-NC-SA 4.0 : partage libre avec le nom de l’auteur, sans usage commercial, sous la même licence. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique. Les pages de droit n’ont pas encore été relues par un juriste. Elles portent cette mention. Contenu vérifié en décembre 2026.",
+ "juriste": "à relire"
+}

@@ -1,0 +1,45 @@
+# Le travail social en psychiatrie
+
+Le métier d’assistant de service social et le secret professionnel. 2 chapitres, 40 sources, 3 messages clés par chapitre.
+
+État : contrôle scientifique fait le 25 décembre 2026, voir `docs/controle-scientifique.md`. Les pages de droit n'ont pas encore été relues par un juriste : elles le disent.
+
+## Les messages clés
+
+### 1. L’assistant de service social agit sur la vie sociale
+
+- L’assistant social évalue toute la situation, avec la personne.
+- Les conditions de vie et la santé mentale sont liées.
+- L’aide au logement et à l’emploi a des essais favorables.
+
+### 2. Le secret protège la personne et connaît des limites
+
+- Le secret est la règle, avec des exceptions prévues par la loi.
+- Partagez le strict nécessaire et informez la personne, sauf exception légale.
+- Porter secours à une personne en danger reste obligatoire.
+
+## Voir le cours
+
+En ligne : https://thot586.github.io/le-travail-social-en-psychiatrie-et-le-secret/
+
+Ou ouvrir `index.html` dans un navigateur. La page est seule : elle n'a pas besoin d'internet.
+
+- Avancer : Espace, Entrée, flèche droite, Page suivante, ou le bouton. Au téléphone, glisser le doigt.
+- Reculer : Maj + Espace, flèche gauche, Page précédente.
+- Le menu en haut à gauche ouvre le plan. Un mot souligné montre son explication.
+- L'impression donne une version sur papier.
+
+## Modifier le cours
+
+Tout le contenu est dans `cours.json`. Python 3 suffit.
+
+```bash
+python3 outils/controle.py cours.json     # textes, sources et forme
+python3 outils/construire.py              # refait index.html
+node outils/regarde.js index.html /tmp/vues   # essai à 7 tailles d'écran, demande Playwright
+```
+
+## Auteur et licence
+
+Dr FENOHASINA T.J. Felicien, psychiatre. Licence CC BY-NC-SA 4.0 pour le texte : voir `LICENCE.md`.
+Les situations sont fictives. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique.
