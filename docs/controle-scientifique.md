@@ -165,3 +165,10 @@ Manquaient : L119-2, L226-2-1 et L226-2-2, 223-6, 434-3. Les ajouts sont dans le
 | Partagez le strict nécessaire et informez toujours la personne. | Partagez le strict nécessaire et informez la personne, sauf exception légale. | https://www.conseil-national.medecin.fr/sites/default/files/2025-07/cnom_echanges_et_partage_informations.pdf |
 | La personne doit consentir avant tout partage. | Sauf exception de la loi, la personne doit consentir avant. | https://www.action-sociale.org/Ressources/Reglementation/casf_aide_sociale/LEGISCTA000019282499/Legislatif.html |
 | Social treatments [chapitre de livre]. Oxford University Press. | Social treatments [chapitre de livre]. Dans Psychiatry (5e éd.). Oxford University Press. | https://doi.org/10.1093/oso/9780198754008.003.0021 |
+
+## Ajout du 26 décembre 2026 : les écrans « Dans la vraie vie »
+
+Chaque chapitre a 3 moments avec une phrase à dire. Ces phrases sont les nôtres : aucune étude ne les a testées mot à mot.
+Les sources citées soutiennent les faits et la manière d'écouter. Sources ajoutées :
+
+- OMS, manuel clinique, 2014 : page officielle ouverte ; manuel lu dans une copie. Il vise les soignants. https://www.paho.org/en/documents/clinical-handbook-health-care-women-subjected-intimate-partner-violence-or-sexual
