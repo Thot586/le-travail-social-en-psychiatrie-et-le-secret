@@ -7,7 +7,7 @@
   {
    "id": "metier",
    "titre": "L’assistant de service social agit sur la vie sociale",
-   "piece": "entretien",
+   "piece": "boussole",
    "objectifs": [
     "Définir le métier et dire qui peut l’exercer.",
     "Repérer les domaines d’une évaluation sociale.",
@@ -51,10 +51,10 @@
      "M. R. dit ne plus ouvrir son courrier."
     ],
     "issue": [
-     "Proposer d’ouvrir le courrier ensemble, avec son accord.",
-     "Faire le point sur le loyer, les ressources et les droits.",
-     "Chercher une urgence, comme un risque d’expulsion.",
-     "Informer M. R. avant un échange avec l’équipe."
+     "Dire à M. R. : « Ces relances ont l’air lourdes à porter. Voulez-vous les ouvrir avec moi ? »",
+     "Avec son accord, chercher d’abord une urgence, comme un risque d’expulsion.",
+     "Faire ensuite le point sur le loyer, les ressources et les droits.",
+     "Informer M. R. avant un échange avec l’équipe."
     ],
     "incertain": [
      "Le montant des dettes reste inconnu.",
@@ -432,6 +432,45 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : le courrier, les choix, le travail",
+    "items": [
+     {
+      "moment": "La personne dit : « Je n’ouvre plus mon courrier. Ça me rend malade. »",
+      "dire": "« Rien que de voir ces enveloppes, ça peut donner la boule au ventre. Si vous voulez, apportez-les fermées et nous en ouvrirons une ensemble. »",
+      "pourquoi": "La peur est reconnue avant les papiers. Une seule lettre suffit pour commencer.",
+      "bloque": {
+       "si": "Si elle ne veut rien ouvrir :",
+       "alors": "demander si un loyer ou une coupure l’inquiète. Fixer un rendez-vous proche, avec les lettres."
+      }
+     },
+     {
+      "moment": "La personne dit : « Faites comme vous voulez, c’est vous qui savez. »",
+      "dire": "« On a parfois l’impression de ne plus avoir la main, et c’est décourageant. Je vous explique les choix, et c’est vous qui décidez. Qu’est-ce qui vous pèse le plus cette semaine ? »",
+      "pourquoi": "Le découragement est reconnu. La question aide à trouver un premier objectif.",
+      "bloque": {
+       "si": "Si la personne répond qu’elle ne sait pas :",
+       "alors": "proposer deux sujets concrets, comme le loyer ou les soins. Revoir ce choix au prochain rendez-vous."
+      }
+     },
+     {
+      "moment": "Un homme dit : « Je voudrais retravailler, mais qui voudrait de moi ? »",
+      "dire": "« L’envie de travailler et la peur d’être refusé, les deux se comprennent. Des programmes d’emploi accompagné existent. Voulez-vous que nous cherchions s’il y en a un près de chez vous ? »",
+      "pourquoi": "Son envie est prise au sérieux. Aucune embauche n’est promise.",
+      "bloque": {
+       "si": "S’il n’y a pas de programme accessible :",
+       "alors": "chercher avec lui un premier pas réaliste. Noter ce qu’il aime faire et qui peut le soutenir."
+      }
+     }
+    ],
+    "sources": [
+     "mcknight2019",
+     "richardson2013",
+     "stanhope2013",
+     "aoki2022",
+     "frederick2019"
+    ]
+   },
    "messages": [
     "L’assistant social évalue toute la situation, avec la personne.",
     "Les conditions de vie et la santé mentale sont liées.",
@@ -493,7 +532,7 @@
     {
      "affirmation": "Le secret interdit tout échange dans une équipe de soins.",
      "reponse": false,
-     "explication": "La loi permet un partage limité au nécessaire, avec information.",
+     "explication": "La loi permet un partage limité au nécessaire. La personne en est informée.",
      "sources": [
       "csp_l1110_4"
      ]
@@ -529,12 +568,11 @@
     ],
     "issue": [
      "La peur de l’enfant appelle une évaluation sans délai.",
-     "L’inquiétude pour l’enfant est transmise au département.",
-     "La loi le permet. Selon la mission exercée, elle l’impose.",
-     "Mme L. en est informée, sauf si cela nuit à l’enfant.",
-     "Seuls les faits utiles à la protection de l’enfant sont transmis.",
-     "Elle reçoit le 3919 et des repères pour se protéger.",
-     "En danger immédiat, il faut appeler le 17 ou le 112."
+     "Même si Mme L. dit que tout va mieux, cette peur compte.",
+     "La loi permet d’alerter le département, ou l’impose selon la mission.",
+     "Prévenir Mme L., seule, sauf si cela nuit à l’enfant : « Je comprends votre peur. Je vais transmettre au département les seuls faits utiles pour protéger votre fils. »",
+     "Lui donner le 3919 sans l’exposer, et des repères pour se protéger.",
+     "En danger immédiat, appeler le 17 ou le 112."
     ],
     "incertain": [
      "La gravité du danger pour Mme L. reste à évaluer.",
@@ -976,6 +1014,46 @@
      ]
     }
    ],
+   "pratique": {
+    "titre": "Dans la vraie vie : tenir le secret et dire ses limites",
+    "items": [
+     {
+      "moment": "Au téléphone, une femme dit : « Il m’a encore frappée. N’en parlez à personne. »",
+      "dire": "« D’abord, pouvez-vous parler sans que personne vous entende ? Je vous crois, et vous avez bien fait de le dire. Je ne peux pas promettre un secret total, et je vais vous expliquer ce qui pourrait être transmis, et pourquoi. »",
+      "pourquoi": "La sécurité de l’appel passe d’abord. Elle est crue, sans fausse promesse. Si quelqu’un écoute, convenir d’un autre moment.",
+      "bloque": {
+       "si": "Si elle veut retirer ce qu’elle vient de dire :",
+       "alors": "reconnaître sa peur, sans la presser. Donner le 3919 d’une façon qui ne l’expose pas. En danger immédiat, appeler le 17 ou le 112. Par écrit, le 114."
+      }
+     },
+     {
+      "moment": "Son frère appelle : « Je suis de la famille. Dites-moi ce qu’il vous raconte. »",
+      "dire": "« Vous vous inquiétez pour lui, et ne rien savoir doit être dur. Je ne donne aucune information au téléphone, même pas si je connais quelqu’un. Mais je peux vous écouter : qu’est-ce qui vous inquiète ? »",
+      "pourquoi": "L’inquiétude est reconnue. Aucun suivi n’est confirmé. Le frère peut quand même parler.",
+      "bloque": {
+       "si": "S’il a peur que son frère se fasse du mal :",
+       "alors": "alerter un soignant le jour même. Conseiller au frère de ne pas le laisser seul. Donner le 3114, et le 15 ou le 112 en urgence."
+      }
+     },
+     {
+      "moment": "Dans le couloir, un collègue demande : « Alors, c’est quoi son histoire ? »",
+      "dire": "« Je vois que tu veux bien faire avec elle, et c’est précieux. De quoi as-tu besoin pour t’occuper d’elle ? On en parle porte fermée, une fois qu’elle est prévenue. »",
+      "pourquoi": "Le collègue n’est pas mis en cause. Le partage reste utile et limité.",
+      "bloque": {
+       "si": "Si ce collègue ne participe pas à sa prise en charge :",
+       "alors": "demander d’abord à la personne son accord, sauf exception légale. Si elle refuse, garder l’information, sauf danger."
+      }
+     }
+    ],
+    "sources": [
+     "csp_l1110_4",
+     "csp_l1110_12",
+     "cp_223_6",
+     "annuaire_3919",
+     "numeros",
+     "oms2014"
+    ]
+   },
    "messages": [
     "Le secret est la règle, avec des exceptions prévues par la loi.",
     "Partagez le strict nécessaire et informez la personne, sauf exception légale.",
@@ -1332,6 +1410,13 @@
    "nature": "loi",
    "court": "Code pénal, 226-13",
    "droit": true
+  },
+  "oms2014": {
+   "apa": "Organisation mondiale de la Santé. (2014). Health care for women subjected to intimate partner violence or sexual violence: A clinical handbook (WHO/RHR/14.26).",
+   "url": "https://www.paho.org/en/documents/clinical-handbook-health-care-women-subjected-intimate-partner-violence-or-sexual",
+   "doi": null,
+   "nature": "livre",
+   "court": "OMS, manuel clinique, 2014"
   }
  },
  "mentions": "Cours écrit pour fenohasina.fr par le Dr Fenohasina. Licence CC BY-NC-SA 4.0 : partage libre avec le nom de l’auteur, sans usage commercial, sous la même licence. Ce cours informe. Il ne remplace ni un avis médical, ni un avis juridique. Les pages de droit n’ont pas encore été relues par un juriste. Elles portent cette mention. Contenu vérifié en décembre 2026.",
