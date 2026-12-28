@@ -1082,11 +1082,11 @@
     {
      "question": "Que risque une violation du secret professionnel ?",
      "choix": [
-      "6 mois de prison et 15 000 euros d’amende",
       "1 an de prison et 15 000 euros d’amende",
+      "6 mois de prison et 15 000 euros d’amende",
       "1 an de prison et 30 000 euros d’amende"
      ],
-     "bonne": 1,
+     "bonne": 0,
      "explication": "Ce sont les peines maximales prévues par l’article 226-13.",
      "sources": [
       "cp_226_13"
@@ -1095,11 +1095,11 @@
     {
      "question": "Que faut-il avant un partage hors de l’équipe de soins ?",
      "choix": [
-      "Le consentement de la personne au partage des informations",
+      "L’accord des proches qui connaissent le dossier",
       "L’accord écrit du médecin responsable du suivi",
-      "L’accord des proches qui connaissent le dossier"
+      "Le consentement de la personne au partage des informations"
      ],
-     "bonne": 0,
+     "bonne": 2,
      "explication": "La loi demande un consentement préalable.",
      "sources": [
       "csp_l1110_4"
@@ -1109,11 +1109,11 @@
      "question": "Quel numéro concerne un enfant en danger ?",
      "choix": [
       "Le 3133",
-      "Le 3919",
       "Le 119",
+      "Le 3919",
       "Le 3114"
      ],
-     "bonne": 2,
+     "bonne": 1,
      "explication": "Le 119 répond jour et nuit, gratuitement.",
      "sources": [
       "numeros"
