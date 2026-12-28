@@ -15,8 +15,16 @@
    ],
    "vrai_faux": [
     {
-     "affirmation": "Chacun peut prendre le titre d’assistant de service social.",
+     "affirmation": "Dans l’essai français, le logement accompagné a réduit les symptômes.",
      "reponse": false,
+     "explication": "Le logement est devenu plus stable. Les symptômes n’ont pas différé.",
+     "sources": [
+      "tinland2020"
+     ]
+    },
+    {
+     "affirmation": "Le titre d’assistant de service social est réservé.",
+     "reponse": true,
      "explication": "La loi le réserve aux personnes diplômées ou autorisées.",
      "sources": [
       "casf_l411_1"
@@ -28,14 +36,6 @@
      "explication": "Une méta-analyse retrouve ce lien. Elle ne prouve pas la cause.",
      "sources": [
       "richardson2013"
-     ]
-    },
-    {
-     "affirmation": "Dans l’essai français, le logement accompagné a réduit les symptômes.",
-     "reponse": false,
-     "explication": "Le logement est devenu plus stable. Les symptômes n’ont pas différé.",
-     "sources": [
-      "tinland2020"
      ]
     }
    ],
@@ -60,6 +60,14 @@
      "Le montant des dettes reste inconnu.",
      "Le lien entre les soucis et le sommeil reste à explorer.",
      "La place du frère dépend du choix de M. R."
+    ],
+    "titre": "M. R. reçoit des relances pour son loyer",
+    "question_suite": "Quelle information chercher en premier avec M. R. ?",
+    "activite": "Écrire une phrase pour proposer d’ouvrir les relances ensemble. Choisir ensuite le premier élément à vérifier.",
+    "piste": "Le frère rapporte son impression. Ouvrir les relances avec l’accord de M. R. aide à reconnaître une urgence.",
+    "sources": [
+     "mcknight2019",
+     "baesa2021"
     ]
    },
    "ecrans": [
@@ -480,9 +488,9 @@
     {
      "question": "Que réserve l’article L. 411-1 du code de l’action sociale ?",
      "choix": [
-      "Les visites à domicile",
+      "L’évaluation des besoins à domicile",
       "Le titre d’assistant de service social",
-      "Toute aide dans les démarches"
+      "La rédaction des demandes d’ouverture de droits"
      ],
      "bonne": 1,
      "explication": "Il réserve ce titre et ces emplois aux personnes diplômées ou autorisées.",
@@ -493,9 +501,9 @@
     {
      "question": "Qu’est-ce qui a baissé avec le logement d’abord en France ?",
      "choix": [
-      "Les jours passés à l’hôpital",
-      "Les symptômes psychiques",
-      "Les passages aux urgences"
+      "Les journées passées à l’hôpital pendant le suivi",
+      "Les symptômes psychiques rapportés",
+      "Les passages dans les services d’urgence"
      ],
      "bonne": 0,
      "explication": "Les symptômes et les passages aux urgences n’ont pas différé.",
@@ -506,9 +514,9 @@
     {
      "question": "Que montrent les revues sur le conseil en droits dans les soins ?",
      "choix": [
-      "Une guérison des troubles",
-      "Aucun effet financier",
-      "Des gains d’argent et un effet incertain sur la santé"
+      "Une amélioration de la santé sans constat de bénéfice financier",
+      "Un effet constant sur la santé et sur les ressources",
+      "Des gains financiers, avec un effet incertain sur la santé"
      ],
      "bonne": 2,
      "explication": "Les gains financiers sont mieux établis que les effets sur la santé.",
@@ -517,7 +525,9 @@
       "reece2022"
      ]
     }
-   ]
+   ],
+   "question": "Comment choisir la première démarche sociale avec la personne ?",
+   "reprise": "Demander quelle date figure sur le courrier. Laisser M. R. choisir la suite avec vous."
   },
   {
    "id": "secret",
@@ -538,19 +548,19 @@
      ]
     },
     {
-     "affirmation": "La personne peut s’opposer au partage de ses informations.",
-     "reponse": true,
-     "explication": "Elle en est informée et peut s’opposer à tout moment.",
-     "sources": [
-      "csp_l1110_4"
-     ]
-    },
-    {
      "affirmation": "L’exception sur les violences conjugales vise aussi l’assistant social.",
      "reponse": false,
      "explication": "Le texte cite le médecin et les professionnels de santé.",
      "sources": [
       "cp_226_14"
+     ]
+    },
+    {
+     "affirmation": "La personne peut s’opposer au partage de ses informations.",
+     "reponse": true,
+     "explication": "Elle en est informée et peut s’opposer à tout moment.",
+     "sources": [
+      "csp_l1110_4"
      ]
     }
    ],
@@ -578,6 +588,15 @@
      "La gravité du danger pour Mme L. reste à évaluer.",
      "La mission exercée peut créer une obligation de transmettre.",
      "L’équipe et un juriste peuvent aider à décider."
+    ],
+    "titre": "Mme L. demande que sa confidence reste secrète",
+    "question_suite": "Quelle information nouvelle concerne directement son fils ?",
+    "activite": "Citer les paroles de l’enfant. Identifier le destinataire et les seuls éléments utiles à sa protection.",
+    "piste": "La peur de rentrer mérite une évaluation. L’amélioration rapportée par Mme L. laisse cette question ouverte.",
+    "sources": [
+     "cp_226_14",
+     "casf_l226_2",
+     "s3133"
     ]
    },
    "ecrans": [
@@ -1063,9 +1082,9 @@
     {
      "question": "Que risque une violation du secret professionnel ?",
      "choix": [
-      "Un simple rappel à l’ordre",
+      "6 mois de prison et 15 000 euros d’amende",
       "1 an de prison et 15 000 euros d’amende",
-      "Aucune sanction"
+      "1 an de prison et 30 000 euros d’amende"
      ],
      "bonne": 1,
      "explication": "Ce sont les peines maximales prévues par l’article 226-13.",
@@ -1076,9 +1095,9 @@
     {
      "question": "Que faut-il avant un partage hors de l’équipe de soins ?",
      "choix": [
-      "Le consentement de la personne",
-      "L’accord du préfet",
-      "L’avis de la famille"
+      "Le consentement de la personne au partage des informations",
+      "L’accord écrit du médecin responsable du suivi",
+      "L’accord des proches qui connaissent le dossier"
      ],
      "bonne": 0,
      "explication": "La loi demande un consentement préalable.",
@@ -1101,7 +1120,9 @@
      ]
     }
    ],
-   "droit": true
+   "droit": true,
+   "question": "Quelles informations partager, auprès de qui et pour quel motif ?",
+   "reprise": "Pour une transmission, nommer le destinataire, le but et les informations nécessaires à ce but."
   }
  ],
  "glossaire": {
