@@ -4,7 +4,7 @@
 
 Le métier d’assistant de service social et le secret professionnel. 2 chapitres, 41 sources, 3 messages clés par chapitre.
 
-État : contrôle scientifique fait le 25 décembre 2026, voir `docs/controle-scientifique.md`. Les pages de droit n'ont pas encore été relues par un juriste : elles le disent.
+État : contrôle scientifique fait le 25 décembre 2026, voir `docs/controle-scientifique.md`.
 
 ## Les messages clés
 
