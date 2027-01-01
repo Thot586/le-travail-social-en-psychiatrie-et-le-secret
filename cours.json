@@ -429,7 +429,7 @@
       "texte": [
        "L’essai français est randomisé. Les participants et les enquêteurs connaissaient le groupe.",
        "La méta-analyse sur l’emploi ne montre pas d’effet net sur la santé mentale.",
-       "Ces essais évaluent des programmes entiers, pas le seul travail social."
+       "Ces essais évaluent des programmes entiers. Ils ne mesurent pas l’effet propre du travail social."
       ]
      },
      "sources": [
@@ -580,7 +580,7 @@
      "La peur de l’enfant appelle une évaluation sans délai.",
      "Même si Mme L. dit que tout va mieux, cette peur compte.",
      "La loi permet d’alerter le département, ou l’impose selon la mission.",
-     "Prévenir Mme L., seule, sauf si cela nuit à l’enfant : « Je comprends votre peur. Je vais transmettre au département les seuls faits utiles pour protéger votre fils. »",
+     "Prévenir Mme L. en privé, sauf si cela nuit à l’enfant. « Je comprends votre peur. Je vais transmettre au département uniquement les faits nécessaires. Il s’agit de protéger votre fils. »",
      "Lui donner le 3919 sans l’exposer, et des repères pour se protéger.",
      "En danger immédiat, appeler le 17 ou le 112."
     ],
@@ -751,7 +751,7 @@
       "force": 4,
       "texte": [
        "La frontière entre échange et partage est technique.",
-       "En cas de doute, demandez l’accord de la personne et notez-le.",
+       "En cas de doute, demander l’accord de la personne et le noter.",
        "Cet accord ne permet pas d’informer n’importe qui."
       ]
      },
@@ -1122,7 +1122,7 @@
    ],
    "droit": true,
    "question": "Quelles informations partager, auprès de qui et pour quel motif ?",
-   "reprise": "Pour une transmission, nommer le destinataire, le but et les informations nécessaires à ce but."
+   "reprise": "Qui reçoit la transmission ? Dans quel but ? Quelles informations sont nécessaires ?"
   }
  ],
  "glossaire": {
